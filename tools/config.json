@@ -1,0 +1,33 @@
+{
+ "n": 4189,
+ "name": "Gentle Guide for Grieving a Pet",
+ "function": "Gentle interactive guide to grieving a pet with educational guidance, myths vs facts and FAQs — at your own pace, with no deadline for grief",
+ "palette": "#e7c9a9",
+ "layout": "arc",
+ "port": 41890,
+ "defaults": [
+  10.0,
+  5.0,
+  1.0,
+  8.0
+ ],
+ "result": [
+  5.0,
+  0.62,
+  10.0,
+  50.0
+ ],
+ "inputs": [
+  "Guide topics",
+  "Topics read",
+  "Topics per week",
+  "Weeks of reading"
+ ],
+ "outputs": [
+  "Topics remaining",
+  "Needed per week",
+  "Projected topics read",
+  "Read so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 104 v-34\" stroke=\"#e7c9a9\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M60 62 C44 46 44 28 60 12 C76 28 76 46 60 62Z\" fill=\"#e7c9a9\"/><ellipse cx=\"60\" cy=\"106\" rx=\"26\" ry=\"7\" fill=\"#e7c9a9\" opacity=\".6\"/></svg>"
+}
